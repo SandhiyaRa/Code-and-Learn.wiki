@@ -1,4 +1,4 @@
-Examples for the concept of Two - Pointers approach:
+Discussed Examples for the concept of Two - Pointers approach:
 
 1. Valid Palindrome
 2. Two-Sum-II
